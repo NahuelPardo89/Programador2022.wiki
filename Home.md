@@ -24,11 +24,11 @@ Valoración final Ética y Deontología Profesional:
 
    Tanto el dueño de la veterinaria,  como el programador son responsables:
 
-  -Dueño de la Veterinaria: solo debería haberle brindado al programador las fotos  de los perros, sin los  datos personales de sus dueños ya que no 
-   tenia consentimiento.
+    -Dueño de la Veterinaria: solo debería haberle brindado al programador las fotos  de los perros, sin los  datos personales de sus dueños ya que no 
+     tenia consentimiento.
 
-   -Programador: Por publicar dichos datos sin haber solicitado el consentimiento de los Clientes al dueño de la veterinaria ya que estaba violando la 
-    ley de confidencialidad
+    -Programador: Por publicar dichos datos sin haber solicitado el consentimiento de los Clientes al dueño de la veterinaria ya que estaba violando la 
+     ley de confidencialidad
 
 
  
