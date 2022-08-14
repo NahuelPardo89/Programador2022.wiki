@@ -1,4 +1,5 @@
 Retrospectiva Módulo programador:
+
 Salvo inconvenientes menores y la ausencia de algunos miembros del grupo, se cumplió en tiempo y forma con las actividades provistas:
 dejando constancia de lo que salió bien, lo que se puede mejorar y el plan de acción con la siguiente herramienta:
 [https://ideaboardz.com/for/Sprint%201/4601199](https://ideaboardz.com/for/Sprint%201/4601199)
@@ -24,15 +25,17 @@ Valoración final Ética y Deontología Profesional:
    ya que publicaron datos personales sin el consentimiento de los dueños violando la confidencialidad de los mismos. 
 
 
-4) Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?.
+4) Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? 
+   ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le 
+   correspondería a cada uno de ellos?.
 
-   Tanto el dueño de la veterinaria,  como el programador son responsables:
+    Tanto el dueño de la veterinaria,  como el programador son responsables:
 
-    -Dueño de la Veterinaria: solo debería haberle brindado al programador las fotos  de los perros, sin los  datos personales de sus dueños ya que no 
-     tenia consentimiento.
+     -Dueño de la Veterinaria: solo debería haberle brindado al programador las fotos  de los perros, sin los  datos personales de sus dueños ya que no 
+      tenia consentimiento.
 
-    -Programador: Por publicar dichos datos sin haber solicitado el consentimiento de los Clientes al dueño de la veterinaria ya que estaba violando la 
-     ley de confidencialidad
+     -Programador: Por publicar dichos datos sin haber solicitado el consentimiento de los Clientes al dueño de la veterinaria ya que estaba violando la 
+      ley de confidencialidad
 
 
  
