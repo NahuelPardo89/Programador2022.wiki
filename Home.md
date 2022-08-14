@@ -1,3 +1,7 @@
+Retrospectiva Módulo programador:
+Salvo inconvenientes menores y la ausencia de algunos miembros del grupo, se cumplió en tiempo y forma con las actividades provistas:
+dejando constancia de lo que salió bien, lo que se puede mejorar y el plan de acción con la siguiente herramienta:
+[https://ideaboardz.com/for/Sprint%201/4601199](https://ideaboardz.com/for/Sprint%201/4601199)
 
 
 
