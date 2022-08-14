@@ -3,7 +3,8 @@
 
 Valoración final Ética y Deontología Profesional:
 1) Comenta y/o fundamenta: ¿consideras que se ha cometido alguna infracción o algún delito?.
-  Si, se cometieron infracciones ,se publicaron datos personales sin el consentimiento de los dueños de los perros.
+  
+ Si, se cometieron infracciones ,se publicaron datos personales sin el consentimiento de los dueños de los perros.
 
 
 2) Si la respuesta a la pregunta anterior fue contestada afirmativamente, responde: ¿qué leyes, decretos y/o normas aprendidas pueden haber sido vulneradas?
